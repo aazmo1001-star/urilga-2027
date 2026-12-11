@@ -39,7 +39,7 @@ section{position:relative;min-height:100svh;display:flex;flex-direction:column;a
 .btn:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--g1);outline-offset:3px}
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity 1.4s cubic-bezier(.22,.61,.36,1),transform 1.4s cubic-bezier(.22,.61,.36,1);transition-delay:var(--d,0s)}
 .js .in .rv,.js .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+
 </style>
 </head>
 <body class="">
@@ -72,7 +72,7 @@ section{position:relative;min-height:100svh;display:flex;flex-direction:column;a
 .dia .lg::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,250,230,0) 38%,rgba(255,250,230,.9) 47%,#fff 50%,rgba(255,250,230,.9) 53%,rgba(255,250,230,0) 62%) no-repeat;background-size:260% 100%;background-position:160% 0;-webkit-mask:url(logo-gold.png) center/contain no-repeat;mask:url(logo-gold.png) center/contain no-repeat;animation:lgShine 3.6s ease-in-out 1.2s infinite}
 @keyframes lgShine{0%{background-position:160% 0}55%,100%{background-position:-60% 0}}
 @keyframes lgGlow{50%{filter:drop-shadow(0 0 9px rgba(255,240,190,1)) drop-shadow(0 0 26px rgba(236,202,122,.7))}}
-@media (prefers-reduced-motion:reduce){.dia .lg,.dia .lg::after{animation:none}}
+
 .dia .caps{margin:clamp(8px,3vw,16px) 0 0;font-size:11px;letter-spacing:.26em;line-height:1.7;max-width:250px}
 .dia .script{font-size:clamp(38px,10.6vw,54px);line-height:1.22;margin:clamp(6px,2vw,12px) 0 0}
 .dia .orn{width:clamp(170px,50vw,230px);height:26px;margin-top:clamp(6px,2.4vw,14px)}
@@ -417,7 +417,7 @@ const EVENT_TIME = new Date('2026-12-24T17:30:00+08:00').getTime();
 const GFORM = {url:'https://docs.google.com/forms/d/e/1FAIpQLSfdurQgljatR-93o62Gns6a0r-TmES8ibUiTRsNxZ4bP2QJ8Q/formResponse',name:'entry.640959016',phone:'entry.704701756',answer:'entry.1641968681'};
 const PROGRAM = [['17:30','Угталт'],['18:00','Нээлт'],['18:10','Захирлын<br>мэндчилгээ'],['18:30','Оройн зоог'],['19:00','Шагнал гардуулах<br>ёслол'],['19:30','Азтан шалгаруулах'],['19:50','Хөгжөөнт тоглоом'],['20:00','Бүжиг']];
 
-const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RM = false; /* iPhone-ий «Reduce Motion» тохиргоо асаалттай байсан ч эффектүүд харагдана */
 const DPR = Math.min(2, window.devicePixelRatio || 1);
 const $ = id => document.getElementById(id);
 const rnd = (a,b) => a + Math.random()*(b-a);
