@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шинэ жилийн урилга 2027</title>
+<meta name="claude:search" content="Хөдөлгөөнт шинэ жилийн цахим урилга: шөнийн хар хөх тэнгэр, алтан ромбо хүрээтэй нүүр, тоосонцороос бүтэх гацуур мод, захидал, бенгал галаар бичигдэх огноо ба тоолуур, хөтөлбөр, байршил, дресс код, ирэхээ баталгаажуулах хэсэг, 2027 салют. Animated New Year e-invitation, digital invite card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Prata&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* VOICE  occasion: hushed, formal, festive night
+   IDEA   a luxury printed invitation come alive on a winter night sky
+   PICTURE particle Christmas tree, sparkler-written date, dotted city, hanging baubles
+   COLOUR deep navy night, warm gold, frost silver
+   TYPE   Great Vibes script + Prata display + Montserrat spaced caps
+   LAYOUT one phone-width column of full-screen scenes, auto-tour after opening */
+:root{color-scheme:dark;--n0:#020713;--n1:#07122c;--n2:#0d1d40;--g0:#fff3c6;--g1:#ecca7a;--g2:#c99a45;--g3:#8d6426;--sv:#dfe9f8;--ink:#eef0f5;--mut:#aab6cc}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:auto;background:var(--n0)}
+body{margin:0;background:var(--n0);color:var(--ink);font:16px/1.6 Prata,"Cormorant Garamond",Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden;height:100svh}
+.sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hex{position:fixed;z-index:0;pointer-events:none;clip-path:polygon(25% 4%,75% 4%,100% 50%,75% 96%,25% 96%,0 50%);background:radial-gradient(circle,rgba(110,150,230,.10),rgba(110,150,230,.03) 70%);animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(18px,-30px)}}
+main,.cover{position:relative;z-index:1}
+.col{width:min(480px,100%);margin:0 auto;padding:0 max(18px,4vw)}
+section{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:64px 0}
+.caps{font:500 11px/1.4 Montserrat,Arial,sans-serif;letter-spacing:.36em;text-transform:uppercase;color:#cfd7e8}
+.kick{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 auto 26px}
+.kick svg{width:74px;height:16px;flex:none;overflow:visible}
+.kick svg:first-child{transform:scaleX(-1)}
+.script{font-family:"Great Vibes",cursive;font-weight:400;line-height:1.15;background:linear-gradient(180deg,var(--g0),var(--g1) 45%,var(--g2) 80%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px rgba(236,202,122,.25))}
+.goldtxt{background:linear-gradient(180deg,var(--g0),var(--g1) 50%,var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.orn{width:190px;height:22px;display:block;margin:10px auto 0;overflow:visible}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 30px;border-radius:40px;border:1px solid rgba(236,202,122,.75);background:rgba(10,22,50,.55);color:#f6e7bd;font:500 12px Montserrat,Arial,sans-serif;letter-spacing:.32em;text-decoration:none;cursor:pointer;box-shadow:0 0 22px rgba(236,202,122,.18),inset 0 0 14px rgba(236,202,122,.08)}
+.btn:hover{background:rgba(236,202,122,.12)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--g1);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity 1.4s cubic-bezier(.22,.61,.36,1),transform 1.4s cubic-bezier(.22,.61,.36,1);transition-delay:var(--d,0s)}
+.js .in .rv,.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body class="">
+<canvas class="sky" id="sky"></canvas>
+<div id="hexes" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c6"/><stop offset=".5" stop-color="#ecca7a"/><stop offset="1" stop-color="#b3843a"/></linearGradient>
+  <linearGradient id="gh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff3c6"/><stop offset=".6" stop-color="#ecca7a"/><stop offset="1" stop-color="#b3843a" stop-opacity=".15"/></linearGradient>
+  <symbol id="fl" viewBox="0 0 80 16"><path d="M78 8H31c-6 0-9-5-15-5-6 0-9 4-7 7 2 3 7 2 7-1 0-2-2-3-4-2" fill="none" stroke="url(#gh)" stroke-width="1.5" stroke-linecap="round"/><path d="M38 8c4-5 10-6 15-5-4 2-9 4-15 5z" fill="#ecca7a"/><circle cx="79" cy="8" r="1.6" fill="#fff3c6"/></symbol>
+  <symbol id="orn" viewBox="0 0 190 22"><g fill="none" stroke="url(#gg)" stroke-width="1.6" stroke-linecap="round"><path d="M95 11c-10 0-14-8-24-8-8 0-12 6-8 10 3 3 8 1 7-3M71 3c-14 0-22 8-40 8H6"/><path d="M95 11c10 0 14-8 24-8 8 0 12 6 8 10-3 3-8 1-7-3M119 3c14 0 22 8 40 8h25"/></g><path d="M95 4l5 7-5 7-5-7z" fill="url(#gg)"/><path d="M58 11c3-4 8-5 12-4-3 2-7 3-12 4zM132 11c-3-4-8-5-12-4 3 2 7 3 12 4z" fill="#ecca7a"/></symbol>
+  <symbol id="star4" viewBox="-50 -50 100 100"><path d="M0-48C3-12 12-3 48 0 12 3 3 12 0 48-3 12-12 3-48 0-12-3-3-12 0-48z" fill="url(#gg)"/></symbol>
+  <symbol id="frost" viewBox="0 0 120 120"><g fill="none" stroke="#dfe9f8" stroke-linecap="round" stroke-width="1"><path d="M4 4l100 100M30 30l6-20M30 30l-20 6M52 52l8-26M52 52l-26 8M74 74l7-22M74 74l-22 7M92 92l5-14M92 92l-14 5M18 18l3-12M18 18l-12 3M41 41l12-14M41 41l-14 12M63 63l13-15M63 63l-15 13"/></g></symbol>
+ </defs>
+</svg>
+
+<!-- ===== COVER ===== -->
+<style>
+.cover{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 0 40px;overflow:hidden;transition:opacity 1s ease}
+.cover.out{opacity:0;pointer-events:none}
+.dia{position:relative;width:min(100vw,540px);aspect-ratio:1;flex:none}
+.dia>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.dia .ln{fill:none;stroke:url(#gg);stroke-width:1.3;stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 2.6s ease forwards}
+.dia .ln2{stroke-width:.8;opacity:.7;animation-delay:.35s}
+.dia .gl circle{animation:tw 2.6s ease-in-out infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+.dia .dc{position:absolute;left:12%;right:12%;top:5%;display:flex;flex-direction:column;align-items:center}
+.dia .lg{position:relative;display:block;width:clamp(80px,24vw,104px);aspect-ratio:1;background:url(logo-gold.png) center/contain no-repeat,radial-gradient(circle closest-side,#132a5c 0,#0c1a3e 93%,rgba(12,26,62,0) 95%);filter:drop-shadow(0 0 6px rgba(255,236,170,.8)) drop-shadow(0 0 18px rgba(236,202,122,.45));animation:lgGlow 3.2s ease-in-out infinite}
+.dia .lg::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,250,230,0) 38%,rgba(255,250,230,.9) 47%,#fff 50%,rgba(255,250,230,.9) 53%,rgba(255,250,230,0) 62%) no-repeat;background-size:260% 100%;background-position:160% 0;-webkit-mask:url(logo-gold.png) center/contain no-repeat;mask:url(logo-gold.png) center/contain no-repeat;animation:lgShine 3.6s ease-in-out 1.2s infinite}
+@keyframes lgShine{0%{background-position:160% 0}55%,100%{background-position:-60% 0}}
+@keyframes lgGlow{50%{filter:drop-shadow(0 0 9px rgba(255,240,190,1)) drop-shadow(0 0 26px rgba(236,202,122,.7))}}
+@media (prefers-reduced-motion:reduce){.dia .lg,.dia .lg::after{animation:none}}
+.dia .caps{margin:clamp(8px,3vw,16px) 0 0;font-size:11px;letter-spacing:.26em;line-height:1.7;max-width:250px}
+.dia .script{font-size:clamp(38px,10.6vw,54px);line-height:1.22;margin:clamp(6px,2vw,12px) 0 0}
+.dia .orn{width:clamp(170px,50vw,230px);height:26px;margin-top:clamp(6px,2.4vw,14px)}
+.dia .burst{position:absolute;inset:auto;left:50%;top:100%;width:min(100vw,540px);height:min(100vw,540px);transform:translate(-50%,-50%);pointer-events:none;overflow:visible}
+.burst .rays{transform-origin:50% 50%;animation:rays 6s ease-in-out infinite}
+@keyframes rays{50%{opacity:.6;transform:scale(1.06)}}
+.burst .core{animation:pulse 2.4s ease-in-out infinite;transform-origin:50% 50%;transform-box:fill-box}
+@keyframes pulse{50%{transform:scale(1.35);opacity:.85}}
+.topdot{position:absolute;left:50%;top:0;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:#fff6d6;box-shadow:0 0 14px 5px rgba(255,231,160,.75)}
+.cover .btn{text-transform:uppercase;margin-top:clamp(40px,11vw,64px);font-size:13px;min-height:50px;padding:0 34px;animation:breathe 2.6s ease-in-out infinite}
+@keyframes breathe{50%{box-shadow:0 0 34px rgba(236,202,122,.42),inset 0 0 14px rgba(236,202,122,.14)}}
+</style>
+<section class="cover" id="cover" aria-label="Урилгын нүүр">
+ <div class="dia">
+  <svg viewBox="0 0 400 400" aria-hidden="true"><path class="ln" d="M200 2 398 200 200 398 2 200Z"/><path class="ln ln2" d="M200 16 384 200 200 384 16 200Z"/><g class="gl" fill="#fff3c6" id="diaGl"></g></svg>
+  <span class="topdot"></span>
+  <div class="dc">
+   <span class="lg" role="img" aria-label="Өсвөрийн Зохион Бүтээгчдийн Сургуулийн лого"></span>
+   <p class="caps" id="cvOrg">Өсвөрийн зохион<br>бүтээгчдийн сургууль</p>
+   <h1 class="script">Шинэ жилийн<br>баярын урилга</h1>
+   <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
+  </div>
+  <svg class="burst" viewBox="-200 -200 400 400" aria-hidden="true">
+   <defs><radialGradient id="bc"><stop offset="0" stop-color="#fffbe9"/><stop offset=".25" stop-color="#ffe7a0" stop-opacity=".9"/><stop offset="1" stop-color="#ecca7a" stop-opacity="0"/></radialGradient>
+   <linearGradient id="ray" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff0c4" stop-opacity=".9"/><stop offset="1" stop-color="#fff0c4" stop-opacity="0"/></linearGradient></defs>
+   <g class="rays" id="rays"></g>
+   <rect x="-190" y="-1" width="380" height="2" rx="1" fill="url(#hstreak)"/>
+   <linearGradient id="hstreak" x1="0" x2="1"><stop offset="0" stop-color="#ffe9b0" stop-opacity="0"/><stop offset=".5" stop-color="#fff6dc"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></linearGradient>
+   <rect x="-1" y="-70" width="2" height="140" rx="1" fill="url(#vstreak)"/>
+   <linearGradient id="vstreak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9b0" stop-opacity="0"/><stop offset=".5" stop-color="#fff6dc"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></linearGradient>
+   <circle class="core" r="34" fill="url(#bc)"/><circle r="5" fill="#fffdf2"/>
+  </svg>
+ </div>
+ <a class="btn" id="openBtn" href="#hero">Урилгыг нээх</a>
+</section>
+
+<main id="main">
+<!-- ===== HERO TREE ===== -->
+<style>
+#hero{padding:0;overflow:hidden}
+#hero canvas{position:absolute;inset:0;width:100%;height:100%}
+#hero .top{position:absolute;top:5svh;left:0;right:0}
+#hero .hk{letter-spacing:.26em;line-height:1.7}
+#hero .hk svg{width:56px}
+#hero .bot{position:absolute;left:0;right:0;bottom:6svh}
+#hero .t{opacity:0;transform:translateY(14px);transition:opacity 1.4s ease,transform 1.4s ease}
+#hero .t.on{opacity:1;transform:none}
+#hero .script{font-size:clamp(30px,8.5vw,40px);margin:0}
+.big{font:400 clamp(70px,min(25vw,15svh),128px)/.95 Prata,Georgia,serif;margin:4px 0 0;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6)) drop-shadow(0 0 18px rgba(236,202,122,.25))}
+#hero .big{transform:translateY(60px)}
+#hero .big.on{transform:none;transition-duration:1.8s}
+.date-s{font:500 12px Montserrat,Arial,sans-serif;letter-spacing:.32em;color:#d9dfeb;margin-top:6px}
+</style>
+<section id="hero" aria-label="Гацуур мод">
+ <canvas id="treeC" aria-hidden="true"></canvas>
+ <div class="top t" id="hTop"><div class="kick caps hk"><svg aria-hidden="true"><use href="#fl"/></svg><span>Өсвөрийн зохион<br>бүтээгчдийн сургууль</span><svg aria-hidden="true"><use href="#fl"/></svg></div></div>
+ <div class="bot">
+  <p class="script t" id="hScript">Шинэ жилийн баярын урилга</p>
+  <p class="big goldtxt t" id="hYear">2027</p>
+  <svg class="orn t" id="hOrn" aria-hidden="true"><use href="#orn"/></svg>
+  <p class="date-s t" id="hDate">2026.12.24 · 17:30</p>
+ </div>
+</section>
+
+<!-- ===== GREETING RIBBON ===== -->
+<style>
+#greet{min-height:58svh;overflow:hidden}
+html,body{overflow-x:clip}
+#greet .script{font-size:clamp(46px,13vw,66px);margin:0 0 10px}
+.ribbon{width:min(140vw,760px);height:120px;margin:0 -20vw;overflow:visible}
+.ribbon .rb{fill:none;stroke-linecap:round;stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 2.4s cubic-bezier(.6,.1,.2,1)}
+#greet.in .ribbon .rb{stroke-dashoffset:0}
+#greet.in .ribbon .rb2{transition-delay:.25s}
+.ribbon .gl{opacity:0;transition:opacity 1s 1.8s}
+#greet.in .ribbon .gl{opacity:1}
+.ribbon .gl circle{animation:tw 2.4s ease-in-out infinite}
+</style>
+<section id="greet" aria-label="Мэндчилгээ">
+ <h2 class="script rv">Шинэ оны мэнд!</h2>
+ <svg class="ribbon" viewBox="0 0 760 120" aria-hidden="true">
+  <defs><linearGradient id="rbg" x1="0" x2="1"><stop offset="0" stop-color="#8d6426"/><stop offset=".3" stop-color="#ffe6a6"/><stop offset=".55" stop-color="#c99a45"/><stop offset=".8" stop-color="#fff3c6"/><stop offset="1" stop-color="#a77a33"/></linearGradient>
+  <linearGradient id="rbs" x1="0" x2="1"><stop offset="0" stop-color="#7d8da8"/><stop offset=".5" stop-color="#f4f7fc"/><stop offset="1" stop-color="#8b9bb6"/></linearGradient></defs>
+  <path class="rb" d="M-20 78C90 40 170 40 250 66s170 40 260 10 190-40 270-22" stroke="url(#rbg)" stroke-width="22"/>
+  <path class="rb rb2" d="M-20 70C100 98 180 96 260 70s170-40 270-8 170 30 250 12" stroke="url(#rbs)" stroke-width="6" opacity=".85"/>
+  <g class="gl" fill="#fff6d8" id="glit"></g>
+ </svg>
+</section>
+
+<!-- ===== LETTER ===== -->
+<style>
+.card{position:relative;width:100%;padding:58px 26px 44px;border:1px solid rgba(236,202,122,.8);background:linear-gradient(170deg,rgba(13,29,64,.88),rgba(5,12,32,.94));box-shadow:0 0 40px rgba(120,160,255,.08)}
+.card::before{content:"";position:absolute;inset:7px;border:1px solid rgba(236,202,122,.35);pointer-events:none}
+.card .cd{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--g1);box-shadow:0 0 8px var(--g1)}
+.card .top-orn{position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:150px;height:24px;background:var(--n1);padding:0 8px}
+.card .fr{position:absolute;width:82px;height:82px;opacity:.55}
+.namebox{position:relative}
+.namebox canvas{position:absolute;left:-20px;right:-20px;top:-40px;bottom:-30px;width:calc(100% + 40px);height:calc(100% + 70px);pointer-events:none}
+.card h2{font:400 clamp(25px,7vw,31px)/1.25 Prata,Georgia,serif;margin:0 0 22px}
+.js .card h2{opacity:0;filter:blur(8px);transition:opacity 1.8s ease .4s,filter 1.8s ease .4s}
+.js #letter.in .card h2{opacity:1;filter:none}
+.card p{font-size:17px;line-height:1.65;color:#e4e7ef;margin:0 0 18px}
+.card .hl{color:var(--g1)}
+.sig{margin-top:26px}
+.sig b{display:block;font-weight:400;font-size:20px;color:var(--g0)}
+.sig span{font:500 10px Montserrat,Arial,sans-serif;letter-spacing:.3em;color:var(--mut);text-transform:uppercase}
+/* ид шидийн бичээс */
+.mgC{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.mg{--fc:#e4e7ef}.mg.hl{--fc:var(--g1)}.sig b.mg{--fc:var(--g0)}
+.mg .w{white-space:nowrap}
+.mg .ch{display:inline-block}
+.js .mg .ch{opacity:0}
+.js .mg .ch.on{opacity:1;animation:mgIn 1.4s cubic-bezier(.2,.7,.3,1) both}
+@keyframes mgIn{0%{opacity:0;filter:blur(7px);transform:translateY(-8px) scale(1.4);color:#fffbea;text-shadow:0 0 14px rgba(255,236,170,1)}
+ 35%{opacity:1;filter:blur(0);transform:translateY(0) scale(1.06);color:#fff3c4;text-shadow:0 0 10px rgba(255,226,140,.95),0 0 22px rgba(150,190,255,.55)}
+ 100%{opacity:1;filter:none;transform:none;color:var(--fc);text-shadow:0 0 0 rgba(255,226,140,0)}}
+.sig b.glint{animation:glint 2.4s ease-out}
+@keyframes glint{0%{text-shadow:0 0 0 rgba(255,226,140,0)}25%{text-shadow:0 0 18px rgba(255,226,140,.95),0 0 34px rgba(150,190,255,.6)}100%{text-shadow:0 0 0 rgba(255,226,140,0)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<section id="letter" aria-label="Урилгын захидал">
+ <div class="col">
+  <div class="card">
+   <span class="cd" style="left:-3px;top:-3px"></span><span class="cd" style="right:-3px;top:-3px"></span><span class="cd" style="left:-3px;bottom:-3px"></span><span class="cd" style="right:-3px;bottom:-3px"></span>
+   <svg class="top-orn" viewBox="0 0 190 22" aria-hidden="true"><use href="#orn"/></svg>
+   <svg class="fr" style="left:4px;top:4px" aria-hidden="true"><use href="#frost"/></svg>
+   <svg class="fr" style="right:4px;top:4px;transform:scaleX(-1)" aria-hidden="true"><use href="#frost"/></svg>
+   <svg class="fr" style="left:4px;bottom:4px;transform:scaleY(-1)" aria-hidden="true"><use href="#frost"/></svg>
+   <svg class="fr" style="right:4px;bottom:4px;transform:scale(-1,-1)" aria-hidden="true"><use href="#frost"/></svg>
+   <div class="namebox"><canvas id="dustC" aria-hidden="true"></canvas><h2 class="goldtxt">Эрхэм хүндэт<br>танаа</h2></div>
+   <canvas class="mgC" id="mgC" aria-hidden="true"></canvas>
+   <p class="mg">«Өсвөрийн Зохион Бүтээгчид»-ийн хамт олны хуучин оноо үдэж, шинэ оноо угтах Шинэ жилийн баярын үдэшлэгт хүрэлцэн ирэхийг хүндэтгэн урьж байна.</p>
+   <p class="mg">Улиран одож буй 2026 он бидний хувьд хөдөлмөр бүтээл, амжилт, хамтын зүтгэлээр дүүрэн жил байлаа.</p>
+   <p class="mg">Шинэ онд та бүхэнд эрүүл энх, аз жаргал, ажил үйлсийн өндөр амжилт хүсье.</p>
+   <p class="mg hl">Таны оролцоо энэ үдшийн хамгийн нандин чимэг байх болно.</p>
+   <div class="sig"><b class="mg">Техник Технологийн Тэнхим</b></div>
+  </div>
+ </div>
+</section>
+
+<!-- ===== WHEN ===== -->
+<style>
+.pen{position:relative;width:min(92%,380px);margin:0 auto}
+.pen svg{width:100%;height:auto;overflow:visible;display:block}
+.pen path{fill:none;stroke:url(#gg);stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 4px rgba(255,220,140,.9)) drop-shadow(0 0 12px rgba(236,202,122,.6))}
+.pen .dot{fill:#fff1c2;opacity:0;transition:opacity .4s;filter:drop-shadow(0 0 6px #ffe29a)}
+.pen canvas{position:absolute;left:-10%;top:-30%;width:120%;height:160%;pointer-events:none}
+.when-t{font-size:clamp(18px,5vw,21px);line-height:1.5;color:#eee5c8;margin:22px 0 4px}
+.when-h{font-size:clamp(24px,7vw,30px);margin:4px 0 0}
+.cd4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:min(100%,380px);margin:30px auto 0}
+.cd4 div{border:1px solid rgba(170,190,225,.35);border-radius:14px;padding:12px 2px 10px;background:rgba(9,20,45,.55)}
+.cd4 b{display:block;font:400 clamp(26px,7.5vw,32px)/1.1 Prata,Georgia,serif;color:#f6f1e3;font-variant-numeric:tabular-nums}
+.cd4 span{font:500 9px Montserrat,Arial,sans-serif;letter-spacing:.2em;color:var(--mut)}
+</style>
+<section id="when" aria-label="Хэзээ">
+ <div class="col">
+  <div class="kick caps rv"><svg aria-hidden="true"><use href="#fl"/></svg><span>Хэзээ</span><svg aria-hidden="true"><use href="#fl"/></svg></div>
+  <div class="pen" role="img" aria-label="12.24">
+   <svg viewBox="8 0 300 130" id="penSvg">
+    <path d="M22 42 40 22c1 22 0 58-2 88"/>
+    <path d="M66 46c4-20 40-28 44-4 3 18-22 38-48 66 16-2 34-3 52-1"/>
+    <circle class="dot" cx="130" cy="106" r="5"/>
+    <path d="M150 46c4-20 40-28 44-4 3 18-22 38-48 66 16-2 34-3 52-1"/>
+    <path d="M262 22 230 84c18-1 34-1 52-2"/>
+    <path d="M266 46c-1 22-2 42-4 62"/>
+   </svg>
+   <canvas id="sparkC" aria-hidden="true"></canvas>
+  </div>
+  <p class="when-t rv" style="--d:2.6s">2026 оны 12 дугаар сарын 24,<br>Пүрэв гараг</p>
+  <p class="when-h goldtxt rv" style="--d:2.9s">17:30 цагт</p>
+  <div class="cd4 rv" style="--d:3.2s" aria-live="off">
+   <div><b id="cdD">00</b><span>хоног</span></div><div><b id="cdH">00</b><span>цаг</span></div><div><b id="cdM">00</b><span>минут</span></div><div><b id="cdS">00</b><span>секунд</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- ===== PROGRAM ===== -->
+<style>
+.astro{position:absolute;left:50%;top:54%;width:min(118vw,560px);aspect-ratio:1;transform:translate(-50%,-50%);opacity:.5;pointer-events:none}
+.astro g{transform-origin:50% 50%;animation:spin 90s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.prog{position:relative;list-style:none;margin:0;padding:0;width:100%}
+.prog li{position:relative;width:78%;padding:8px 0}
+.prog li:nth-child(odd){margin-right:auto;padding-left:6%}
+.prog li:nth-child(even){margin-left:auto;padding-right:6%}
+.prog time{display:block;font:500 12px Montserrat,Arial,sans-serif;letter-spacing:.24em;color:var(--g1);font-variant-numeric:tabular-nums}
+.prog strong{display:block;font:400 clamp(21px,6vw,25px)/1.2 Prata,Georgia,serif;color:#f4f1e8;margin-top:4px}
+.prog .gs{position:absolute;top:50%;width:30px;height:30px;margin-top:-15px;filter:drop-shadow(0 0 8px #ffe8a8)}
+.prog li:nth-child(odd) .gs{right:0}
+.prog li:nth-child(even) .gs{left:0}
+.prog .gs{animation:tw 2.8s ease-in-out infinite}
+.flr{position:absolute;left:62%;top:0;width:80px;height:80px;margin:-40px;pointer-events:none;opacity:0;transition:top 1s cubic-bezier(.5,0,.3,1),left 1s cubic-bezier(.5,0,.3,1),opacity .6s}
+.flr i{position:absolute;inset:0;margin:auto;border-radius:50%}
+.flr .c{width:14px;height:14px;background:#fffbe9;box-shadow:0 0 16px 6px #ffe6a0,0 0 46px 16px rgba(236,202,122,.45)}
+.flr .h{width:80px;height:2px;background:linear-gradient(90deg,transparent,#fff0c4,transparent)}
+.flr .v{width:2px;height:80px;background:linear-gradient(180deg,transparent,#fff0c4,transparent)}
+</style>
+<section id="program" aria-label="Хөтөлбөр">
+ <svg class="astro" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#ecca7a" stroke-width=".35"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="90" stroke-dasharray="1 2.4"/><circle cx="100" cy="100" r="62" stroke-opacity=".7"/><ellipse cx="100" cy="100" rx="96" ry="34"/><ellipse cx="100" cy="100" rx="96" ry="34" transform="rotate(60 100 100)"/><ellipse cx="100" cy="100" rx="96" ry="34" transform="rotate(120 100 100)"/><path d="M100 4v192M4 100h192" stroke-opacity=".5"/></g></svg>
+ <div class="col" style="position:relative">
+  <div class="kick caps rv"><svg aria-hidden="true"><use href="#fl"/></svg><span>Хөтөлбөр</span><svg aria-hidden="true"><use href="#fl"/></svg></div>
+  <ol class="prog" id="prog"></ol>
+  <div class="flr" id="flr" aria-hidden="true"><i class="h"></i><i class="v"></i><i class="c"></i></div>
+ </div>
+</section>
+
+<!-- ===== WHERE ===== -->
+<style>
+#where{padding-bottom:70px;justify-content:flex-end}
+#where .scene{position:relative;width:100%;height:min(58svh,470px)}
+#where canvas{position:absolute;inset:0;width:100%;height:100%}
+#where .kick{position:absolute;top:8%;left:0;right:0;z-index:2}
+.venue{font:400 clamp(30px,8.6vw,38px)/1.12 Prata,Georgia,serif;color:#f5ecd2;margin:6px 0 10px}
+#where .btn{letter-spacing:.08em;font-size:13px;margin-top:22px;padding:0 24px}
+#where .btn svg{width:16px;height:16px}
+</style>
+<section id="where" aria-label="Хаана">
+ <div class="scene"><canvas id="cityC" aria-hidden="true"></canvas><div class="kick caps rv"><svg aria-hidden="true"><use href="#fl"/></svg><span>Хаана</span><svg aria-hidden="true"><use href="#fl"/></svg></div></div>
+ <div class="col">
+  <p class="venue rv" style="--d:1s">AURO restaurant</p>
+  <a class="btn rv" style="--d:1.6s" id="mapBtn" href="https://maps.app.goo.gl/Qa4TZGtP8g7wEGnq6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#ecca7a" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>Байршил харах</a>
+ </div>
+</section>
+
+<!-- ===== DRESS CODE ===== -->
+<style>
+.gar{width:100%;height:auto;overflow:visible;display:block}
+.bauble{transform-box:fill-box;transform-origin:50% 0;animation:swing 4.2s ease-in-out infinite}
+.bauble:nth-of-type(2){animation-delay:-1.4s}.bauble:nth-of-type(3){animation-delay:-2.8s}
+@keyframes swing{0%,100%{transform:rotate(3deg)}50%{transform:rotate(-3deg)}}
+.dress-l{margin:10px 0 0;font-size:clamp(17px,5vw,22px);letter-spacing:.04em;color:#f1ead6}
+</style>
+<section id="dress" aria-label="Дресс код">
+ <div class="col">
+  <div class="kick caps rv"><svg aria-hidden="true"><use href="#fl"/></svg><span>Дресс код</span><svg aria-hidden="true"><use href="#fl"/></svg></div>
+  <svg class="gar rv" viewBox="0 0 360 250" aria-hidden="true">
+   <defs>
+    <radialGradient id="bB" cx=".34" cy=".3" r=".8"><stop offset="0" stop-color="#c9e3ff"/><stop offset=".25" stop-color="#4f7fd6"/><stop offset=".7" stop-color="#1b3478"/><stop offset="1" stop-color="#0a1433"/></radialGradient>
+    <radialGradient id="bS" cx=".34" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#d9e1ec"/><stop offset=".75" stop-color="#8e9bb0"/><stop offset="1" stop-color="#4a5468"/></radialGradient>
+    <radialGradient id="bG" cx=".34" cy=".3" r=".8"><stop offset="0" stop-color="#fff0b8"/><stop offset=".3" stop-color="#c9973e"/><stop offset=".75" stop-color="#6d4a17"/><stop offset="1" stop-color="#2e1f0a"/></radialGradient>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v7" stroke="#2b1c06" stroke-width="1.6" opacity=".55"/></pattern>
+    <g id="bow"><path d="M0 0c-6-6-14-6-14 0s8 6 14 0c6-6 14-6 14 0s-8 6-14 0z" fill="url(#gg)"/><path d="M-2 1-6 10M2 1l4 9" stroke="#ecca7a" stroke-width="1.6"/><circle r="2.2" fill="#fff3c6"/></g>
+   </defs>
+   <path d="M-10 20Q180 70 370 20" fill="none" stroke="#c99a45" stroke-width=".8" stroke-dasharray="1.2 4" stroke-linecap="round"/>
+   <g fill="#ecca7a" id="beads"></g>
+   <g class="bauble"><line x1="60" y1="35" x2="60" y2="120" stroke="#ecca7a" stroke-width=".8"/><use href="#bow" x="60" y="36"/><rect x="54" y="118" width="12" height="9" rx="2" fill="url(#gg)"/><circle cx="60" cy="150" r="27" fill="url(#bB)"/><ellipse cx="51" cy="138" rx="8" ry="4.5" fill="#fff" opacity=".45" transform="rotate(-30 51 138)"/></g>
+   <g class="bauble"><line x1="180" y1="48" x2="180" y2="150" stroke="#ecca7a" stroke-width=".8"/><use href="#bow" x="180" y="49"/><rect x="173" y="148" width="14" height="10" rx="2" fill="url(#gg)"/><circle cx="180" cy="186" r="32" fill="url(#bS)"/><ellipse cx="169" cy="172" rx="10" ry="5" fill="#fff" opacity=".6" transform="rotate(-30 169 172)"/></g>
+   <g class="bauble"><line x1="300" y1="35" x2="300" y2="120" stroke="#ecca7a" stroke-width=".8"/><use href="#bow" x="300" y="36"/><rect x="294" y="118" width="12" height="9" rx="2" fill="url(#gg)"/><circle cx="300" cy="150" r="27" fill="url(#bG)"/><circle cx="300" cy="150" r="27" fill="url(#hatch)"/><ellipse cx="291" cy="138" rx="8" ry="4.5" fill="#fff" opacity=".45" transform="rotate(-30 291 138)"/></g>
+  </svg>
+  <p class="dress-l rv" style="--d:.6s">ХҮНДЭТГЭЛИЙН ХУВЦАСЛАЛТ</p>
+ </div>
+</section>
+
+<!-- ===== RSVP ===== -->
+<style>
+#rsvp canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.panel{position:relative;text-align:left;border:1px solid rgba(150,175,220,.4);border-radius:20px;padding:24px 20px;background:linear-gradient(160deg,rgba(22,42,86,.9),rgba(7,16,40,.94));box-shadow:0 20px 50px rgba(0,0,0,.45),inset 0 0 0 6px rgba(255,255,255,.02)}
+.panel label.f{display:block;font:600 10px Montserrat,Arial,sans-serif;letter-spacing:.2em;color:#b9c4d9;margin:16px 0 8px;text-transform:uppercase}
+.panel label.f:first-child{margin-top:0}
+.panel input[type=text],.panel input[type=tel],.panel textarea{width:100%;min-height:48px;padding:12px 14px;border-radius:10px;border:1px solid #2f4470;background:#061028;color:#fff;font:16px Montserrat,Arial,sans-serif}
+.panel textarea{min-height:96px;resize:vertical}
+.opt{display:flex;align-items:center;gap:12px;min-height:50px;padding:0 14px;margin-top:10px;border:1px solid #2f4470;border-radius:10px;background:#081633;font:14px Montserrat,Arial,sans-serif;color:#e4e9f3;cursor:pointer}
+.opt:has(input:checked){border-color:var(--g1);box-shadow:0 0 0 1px var(--g1),0 0 18px rgba(236,202,122,.2)}
+.opt input{width:18px;height:18px;accent-color:#ecca7a;margin:0}
+.gold-b.busy{opacity:.7;pointer-events:none}
+.gold-b{display:flex;align-items:center;justify-content:center;text-decoration:none;width:100%;min-height:50px;margin-top:22px;border:0;border-radius:28px;background:linear-gradient(180deg,#fff0bf,#e7c46f 45%,#b8893a);color:#2a1d07;font:600 14px Montserrat,Arial,sans-serif;letter-spacing:.06em;cursor:pointer;box-shadow:0 8px 24px rgba(201,154,69,.35)}
+.err{color:#ffb7a8;font:13px Montserrat,Arial,sans-serif;margin:10px 0 0;min-height:1em}
+.err.info{color:#ffe7a8}
+.snote{margin:12px 2px 0;font:12px/1.5 Montserrat,Arial,sans-serif;color:rgba(230,224,204,.72);text-align:center}
+.snote b{color:#ecca7a;font-weight:600}
+.thx{text-align:center}
+.chk{width:64px;height:64px;margin:4px auto 14px;display:block}
+.chk circle,.chk path{fill:none;stroke:var(--g1);stroke-width:2}
+.chk path{stroke-dasharray:40;stroke-dashoffset:40;animation:draw .8s .3s ease forwards}
+.thx h3{font:400 23px/1.3 Prata,Georgia,serif;margin:0 0 18px;color:#f5f1e6}
+.sum{text-align:left;background:#061028;border-radius:12px;padding:14px 16px;font:14px/1.9 Montserrat,Arial,sans-serif}
+.sum span{display:inline-block;width:64px;color:var(--mut)}
+.linkb{background:none;border:0;color:var(--g1);text-decoration:underline;font:13px Montserrat,Arial,sans-serif;margin-top:16px;min-height:44px;cursor:pointer}
+.note{font:12px/1.5 Montserrat,Arial,sans-serif;color:#8f9bb3;margin-top:14px;text-align:center}
+</style>
+<section id="rsvp" aria-label="Ирэхээ баталгаажуулах">
+ <canvas id="fxC" aria-hidden="true"></canvas>
+ <div class="col" style="width:min(480px,100%)">
+  <div class="kick caps rv"><svg aria-hidden="true"><use href="#fl"/></svg><span>Ирэхээ баталгаажуулах</span><svg aria-hidden="true"><use href="#fl"/></svg></div>
+  <form class="panel rv" id="rsvpF" novalidate>
+   <label class="f" for="rName">Таны нэр</label><input type="text" id="rName" autocomplete="name" placeholder="Нэрээ бичнэ үү">
+   <label class="f" for="rPhone">Утасны дугаар</label><input type="tel" id="rPhone" inputmode="tel" autocomplete="tel" placeholder="9911 2233">
+   <label class="f" id="rAnsL">Таны хариу</label>
+   <div role="radiogroup" aria-labelledby="rAnsL">
+    <label class="opt"><input type="radio" name="ans" id="rYes" value="Оролцоно">Оролцоно</label>
+    <label class="opt"><input type="radio" name="ans" id="rNo" value="Харамсалтай нь очиж чадахгүй">Харамсалтай нь очиж чадахгүй</label>
+   </div>
+   <p class="err" id="rErr" aria-live="polite"></p>
+   <a class="gold-b" id="rSend" href="#rsvp" role="button">Илгээх</a>
+  </form>
+  <div class="panel thx" id="rsvpT" hidden>
+   <svg class="chk" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="M20 33l8 8 16-17"/></svg>
+   <h3>Баярлалаа! Хариултыг<br>хүлээн авлаа</h3>
+   <div class="sum"><div><span>Нэр</span><b id="sN"></b></div><div><span>Утас</span><b id="sP"></b></div><div><span>Хариу</span><b id="sA"></b></div></div>
+   <button class="linkb" type="button" id="rEdit">Хариултаа өөрчлөх</button>
+  </div>
+ </div>
+</section>
+
+<!-- ===== FINALE ===== -->
+<style>
+#finale{min-height:100svh;padding-top:0}
+#finale canvas{position:absolute;inset:0;width:100%;height:100%}
+#finale .col{position:relative;z-index:2;margin-top:32svh}
+#finale .script{font-size:clamp(40px,11.5vw,56px);margin:0}
+#finale .st{width:26px;height:26px;margin:16px auto;display:block;filter:drop-shadow(0 0 8px #ffe8a8)}
+.fin-s{font-size:18px;line-height:1.6;color:#e6e0cc;margin:0}
+#replay{margin-top:32px;font-size:11px}
+.credit{margin:22px 0 0;font-size:10px;letter-spacing:.08em;color:rgba(230,224,204,.5)}
+</style>
+<section id="finale" aria-label="Төгсгөл">
+ <canvas id="finC" aria-hidden="true"></canvas>
+ <div class="col">
+  <h2 class="script rv">Ирэх 2027 оныг<br>хамтдаа угтъя!</h2>
+  <svg class="st rv" style="--d:.5s" aria-hidden="true"><use href="#star4"/></svg>
+  <p class="fin-s rv" style="--d:.8s">Хүндэтгэсэн,<br>«Техник Технологийн Тэнхим»</p>
+  <button class="btn rv" style="--d:1.5s" id="replay" type="button">Дахин үзэх</button>
+  <p class="credit rv" style="--d:1.8s">Хөгжим: «Sparkling Countdown Dance» · Made with ElevenMusic</p>
+ </div>
+</section>
+</main>
+
+<style>
+.tour{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9;width:46px;height:46px;border-radius:50%;border:1px solid rgba(236,202,122,.6);background:rgba(6,14,34,.75);color:var(--g1);display:none;align-items:center;justify-content:center;cursor:pointer}
+.tour.show{display:flex}
+.snd{bottom:calc(max(14px,env(safe-area-inset-bottom,0px)) + 56px)}
+.tour svg{width:18px;height:18px}
+</style>
+<audio id="bgm" src="sparkling.mp3" loop preload="auto"></audio>
+<button class="tour snd" id="snd" type="button" aria-label="Хөгжмийг унтраах"><svg viewBox="0 0 24 24" fill="none" stroke="#ecca7a" stroke-width="1.8" stroke-linecap="round" id="sndI" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#ecca7a" stroke="none"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button>
+<button class="tour" id="tour" type="button" aria-label="Автоматаар гүйлгэхийг зогсоох"><svg viewBox="0 0 24 24" fill="#ecca7a" id="tourI" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg></button>
+
+<script>
+{
+/* ---------- content that is easy to change ---------- */
+const EVENT_TIME = new Date('2026-12-24T17:30:00+08:00').getTime();
+/* Google Form: fill in from the form's pre-filled link, e.g. {url:'https://docs.google.com/forms/d/e/FORM_ID/formResponse',name:'entry.111',phone:'entry.222',answer:'entry.333'} */
+const GFORM = {url:'https://docs.google.com/forms/d/e/1FAIpQLSfdurQgljatR-93o62Gns6a0r-TmES8ibUiTRsNxZ4bP2QJ8Q/formResponse',name:'entry.640959016',phone:'entry.704701756',answer:'entry.1641968681'};
+const PROGRAM = [['17:30','Угталт'],['18:00','Нээлт'],['18:10','Захирлын<br>мэндчилгээ'],['18:30','Оройн зоог'],['19:00','Шагнал гардуулах<br>ёслол'],['19:30','Азтан шалгаруулах'],['19:50','Хөгжөөнт тоглоом'],['20:00','Бүжиг']];
+
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const DPR = Math.min(2, window.devicePixelRatio || 1);
+const $ = id => document.getElementById(id);
+const rnd = (a,b) => a + Math.random()*(b-a);
+const ease = t => t<.5 ? 4*t*t*t : 1-Math.pow(-2*t+2,3)/2;
+const soft = t => -(Math.cos(Math.PI*t)-1)/2;
+const eo = t => 1-Math.pow(1-t,3);
+function fit(c){const w=c.clientWidth,h=c.clientHeight;if(c.width!==Math.round(w*DPR)||c.height!==Math.round(h*DPR)){c.width=Math.round(w*DPR);c.height=Math.round(h*DPR)}const x=c.getContext('2d');x.setTransform(DPR,0,0,DPR,0,0);return [x,w,h]}
+function glow(x,px,py,r,col,a){const g=x.createRadialGradient(px,py,0,px,py,r);g.addColorStop(0,col.replace('A',a));g.addColorStop(1,col.replace('A',0));x.fillStyle=g;x.beginPath();x.arc(px,py,r,0,7);x.fill()}
+function star4(x,px,py,s,a){x.save();x.globalAlpha=a;x.translate(px,py);const g=x.createLinearGradient(-s,0,s,0);g.addColorStop(0,'rgba(255,240,196,0)');g.addColorStop(.5,'rgba(255,248,226,1)');g.addColorStop(1,'rgba(255,240,196,0)');x.fillStyle=g;x.fillRect(-s,-1,s*2,2);const g2=x.createLinearGradient(0,-s,0,s);g2.addColorStop(0,'rgba(255,240,196,0)');g2.addColorStop(.5,'rgba(255,248,226,1)');g2.addColorStop(1,'rgba(255,240,196,0)');x.fillStyle=g2;x.fillRect(-1,-s,2,s*2);x.restore();glow(x,px,py,s*.35,'rgba(255,230,160,A)',a)}
+
+/* ---------- background sky ---------- */
+const hx=$('hexes');
+for(let i=0;i<9;i++){const d=document.createElement('div');d.className='hex';const s=rnd(60,150);d.style.cssText=`width:${s}px;height:${s*.9}px;left:${rnd(-5,95)}vw;top:${rnd(0,95)}vh;animation-delay:${-rnd(0,26)}s;opacity:${rnd(.5,1)}`;hx.appendChild(d)}
+const skyC=$('sky');let stars=[],shoot=null,snow=[];
+function initSky(){const [,w,h]=fit(skyC);stars=Array.from({length:Math.round(w*h/2600)},()=>({x:rnd(0,w),y:rnd(0,h),r:rnd(.3,1.25),p:rnd(0,6.3),s:rnd(.6,2.2),b:Math.random()<.12}));snow=Array.from({length:Math.round(Math.min(160,w*h/5500))},()=>({x:rnd(0,w),y:rnd(0,h),r:rnd(.6,2.2),v:rnd(.25,.8),ph:rnd(0,6.3),sw:rnd(.15,.45)}))}
+function drawSky(t){const [x,w,h]=fit(skyC);const g=x.createRadialGradient(w/2,h*.18,0,w/2,h*.18,Math.max(w,h)*.95);g.addColorStop(0,'#13244a');g.addColorStop(.45,'#081430');g.addColorStop(1,'#020713');x.fillStyle=g;x.fillRect(0,0,w,h);
+ for(const s of stars){const a=.25+.75*Math.abs(Math.sin(s.p+t*.001*s.s));x.globalAlpha=a;x.fillStyle=s.b?'#fff1c8':'#dfe9ff';x.beginPath();x.arc(s.x,s.y,s.r,0,7);x.fill();if(s.r>1.1&&a>.85){x.globalAlpha=a*.5;x.fillRect(s.x-3,s.y-.3,6,.6);x.fillRect(s.x-.3,s.y-3,.6,6)}}
+ for(const f of snow){if(!RM){f.y+=f.v*(.6+f.r*.35);f.x+=Math.sin(f.ph+t*.0009)*f.sw;if(f.y>h+4){f.y=-4;f.x=rnd(0,w)}if(f.x>w+4)f.x=-4;if(f.x<-4)f.x=w+4}x.globalAlpha=.55+.35*(f.r/2.2);x.fillStyle='#f4f8ff';x.beginPath();x.arc(f.x,f.y,f.r,0,7);x.fill();if(f.r>1.5){x.globalAlpha=.12;x.beginPath();x.arc(f.x,f.y,f.r*2.6,0,7);x.fill()}}
+ x.globalAlpha=1;
+ if(!shoot&&Math.random()<.003)shoot={x:rnd(w*.2,w),y:rnd(0,h*.4),t:0};
+ if(shoot){shoot.t+=1;const p=shoot.t/60,len=90;const sx=shoot.x-p*w*.5,sy=shoot.y+p*h*.25;const gr=x.createLinearGradient(sx,sy,sx+len,sy-len*.5);gr.addColorStop(0,'rgba(255,240,200,.9)');gr.addColorStop(1,'rgba(255,240,200,0)');x.strokeStyle=gr;x.lineWidth=1.4;x.beginPath();x.moveTo(sx,sy);x.lineTo(sx+len,sy-len*.5);x.stroke();if(p>1)shoot=null}}
+
+/* ---------- visibility & reveal ---------- */
+const vis=new Set();
+const io=new IntersectionObserver(es=>{for(const e of es){const id=e.target.id;if(e.isIntersecting){vis.add(id);if(e.intersectionRatio>.2||e.target.offsetHeight>innerHeight){if(!e.target.classList.contains('in')){e.target.classList.add('in');onEnter(id)}}}else vis.delete(id)}},{threshold:[0,.2,.4]});
+document.querySelectorAll('main section').forEach(s=>io.observe(s));
+const loose=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)e.target.classList.add('in')},{threshold:.15});
+document.querySelectorAll('.rv').forEach(r=>loose.observe(r));
+
+/* ---------- hero: particle tree ---------- */
+const treeC=$('treeC');let tree=[],helix=[],heroStart=0,heroOn=false;
+function initTree(){const [,w,h]=fit(treeC);const top=h*.15,H=h*.47,R=Math.min(w*.36,H*.42),cx=w/2;
+ tree=[];const N=Math.round(Math.min(2600,w*5.5));
+ for(let i=0;i<N;i++){const t=Math.sqrt(Math.random());const ang=rnd(0,6.283);const rr=t*R*(.35+.65*Math.sqrt(Math.random()));const c=Math.random();
+  tree.push({t,ang,rr,top,H,cx,sx:rnd(-w*.1,w*1.1),sy:h*.66+rnd(-14,14),d:rnd(0,1.1),r:Math.random()<.05?rnd(1.3,2):rnd(.4,1.05),col:c<.1?'255,226,150':c<.16?'150,190,255':'225,235,255',ph:rnd(0,6.3)})}
+ helix=[];for(let i=0;i<260;i++){const s=i/259;helix.push({s,t:1-s*.96})}
+ tree.meta={top,H,R,cx,w,h}}
+function drawTree(now){const [x,w,h]=fit(treeC);x.clearRect(0,0,w,h);const m=tree.meta;if(!m)return;const T=(now-heroStart)/1000;
+ // floor glow
+ const fa=Math.min(1,Math.max(0,(T-1.2)/1.5));const fg=x.createRadialGradient(m.cx,m.top+m.H+6,0,m.cx,m.top+m.H+6,m.R*1.4);fg.addColorStop(0,`rgba(120,170,255,${.32*fa})`);fg.addColorStop(1,'rgba(120,170,255,0)');x.save();x.scale(1,.28);x.fillStyle=fg;x.beginPath();x.arc(m.cx,(m.top+m.H+6)/.28,m.R*1.4,0,7);x.fill();x.restore();
+ // sweeping light
+ if(T<1.6){const p=eo(Math.min(1,T/1.3));const lx=-30+p*(w+60),ly=h*.66;glow(x,lx,ly,60,'rgba(255,220,140,A)',.55*(1-Math.max(0,T-1.3)/.3));star4(x,lx,ly,34,1-Math.max(0,T-1.3)/.3)}
+ const rot=now*.00012;
+ for(const p of tree){const k=Math.min(1,Math.max(0,(T-.35-p.d)/1.6));const e=ease(k);
+  const a=p.ang+rot;const tx=m.cx+Math.cos(a)*p.rr,ty=p.top+p.t*p.H+Math.sin(a)*p.rr*.12,z=(Math.sin(a)+1)/2;
+  const px=p.sx+(tx-p.sx)*e,py=p.sy+(ty-p.sy)*e;const tw=.55+.45*Math.sin(p.ph+now*.003);
+  const show=T>p.d*.4?1:0;if(!show)continue;
+  x.globalAlpha=(k<1?.5+.5*k:1)*(.25+.75*z)*tw;x.fillStyle=`rgb(${p.col})`;x.beginPath();x.arc(px,py,p.r*(.7+.5*z),0,7);x.fill()}
+ x.globalAlpha=1;
+ // spiral light ribbon
+ const hp=Math.min(1,Math.max(0,(T-1.4)/1.9));if(hp>0){x.lineCap='round';for(let i=1;i<helix.length;i++){const q=helix[i],q0=helix[i-1];if(q.s>hp)break;const turns=5.5;const a1=q.s*turns*6.283+rot*2,a0=q0.s*turns*6.283+rot*2;const r1=q.t*m.R*1.02,r0=q0.t*m.R*1.02;
+  const x1=m.cx+Math.cos(a1)*r1,y1=m.top+q.t*m.H+Math.sin(a1)*r1*.14,x0=m.cx+Math.cos(a0)*r0,y0=m.top+q0.t*m.H+Math.sin(a0)*r0*.14;const front=Math.sin(a1)>0;
+  x.strokeStyle=front?'rgba(235,244,255,.55)':'rgba(170,200,255,.12)';x.lineWidth=front?1.1:.6;x.beginPath();x.moveTo(x0,y0);x.lineTo(x1,y1);x.stroke()}
+  if(hp<1){const q=helix[Math.floor(hp*(helix.length-1))];const a1=q.s*5.5*6.283+rot*2;const r1=q.t*m.R;glow(x,m.cx+Math.cos(a1)*r1,m.top+q.t*m.H+Math.sin(a1)*r1*.14,22,'rgba(255,245,220,A)',.9)}}
+ // star burst on top
+ const sb=Math.max(0,T-3.2);if(sb>0){const k=Math.min(1,sb/.6);const pulse=1+.12*Math.sin(now*.004);const s=(26+70*Math.max(0,1-sb/1.2))*pulse*k;
+  x.save();x.globalAlpha=Math.min(1,sb*2);for(let i=0;i<14;i++){const ang=i/14*6.283+now*.0002;const L=(i%2?.45:1)*s*2.2;const g=x.createLinearGradient(m.cx,m.top,m.cx+Math.cos(ang)*L,m.top+Math.sin(ang)*L);g.addColorStop(0,'rgba(255,230,160,.55)');g.addColorStop(1,'rgba(255,230,160,0)');x.strokeStyle=g;x.lineWidth=1.2;x.beginPath();x.moveTo(m.cx,m.top);x.lineTo(m.cx+Math.cos(ang)*L,m.top+Math.sin(ang)*L);x.stroke()}x.restore();
+  glow(x,m.cx,m.top,s*1.1,'rgba(255,220,140,A)',.55*k);star4(x,m.cx,m.top,Math.max(18,s*.9),k)}}
+function playHero(){heroStart=performance.now();heroOn=true;const steps=[['hTop',2.2],['hScript',2.6],['hYear',2.9],['hOrn',3.3],['hDate',3.5]];for(const [id,s] of steps){$(id).classList.remove('on');setTimeout(()=>$(id).classList.add('on'),RM?0:s*1000)}}
+
+/* ---------- cover glitter & rays ---------- */
+{let s='';const pts=[[200,2],[398,200],[200,398],[2,200],[200,2]];for(let i=0;i<54;i++){const e=i%4,t=Math.random();const a=pts[e],b=pts[e+1];s+=`<circle cx="${(a[0]+(b[0]-a[0])*t).toFixed(1)}" cy="${(a[1]+(b[1]-a[1])*t).toFixed(1)}" r="${rnd(.5,1.5).toFixed(2)}" style="animation-delay:${(-rnd(0,2.6)).toFixed(2)}s"/>`}$('diaGl').innerHTML=s;
+ let r='';for(let i=0;i<36;i++){const up=i<24;const ang=up?(200+i/23*140):(i-24)/12*360;const L=up?rnd(90,180):rnd(30,70);const w=up?rnd(.6,1.6):rnd(.4,.9);r+=`<rect x="0" y="${(-w/2).toFixed(2)}" width="${L.toFixed(0)}" height="${w.toFixed(2)}" fill="url(#ray)" opacity="${rnd(.35,.9).toFixed(2)}" transform="rotate(${ang.toFixed(1)})"/>`}$('rays').innerHTML=r}
+function restartCover(){document.querySelectorAll('.dia .ln').forEach(l=>{l.style.animation='none';void l.getBoundingClientRect();l.style.animation=''})}
+
+/* ---------- greeting glitter ---------- */
+{const g=$('glit');let s='';for(let i=0;i<46;i++){const px=rnd(0,760),py=58+Math.sin(px/120)*14+rnd(-16,16);s+=`<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${rnd(.6,1.8).toFixed(2)}" style="animation-delay:${(-rnd(0,2.4)).toFixed(2)}s"/>`}g.innerHTML=s}
+
+/* ---------- letter: gold dust around the name ---------- */
+const dustC=$('dustC');let dust=[],dustStart=0;
+function startDust(){const [,w,h]=fit(dustC);dustStart=performance.now();dust=Array.from({length:150},()=>{const a=rnd(0,6.3),r=rnd(w*.2,w*.5);return{a,r,ty:rnd(h*.3,h*.75),tx:rnd(w*.15,w*.85),sp:rnd(.6,1.6),s:rnd(.5,1.6)}})}
+function drawDust(now){const [x,w,h]=fit(dustC);x.clearRect(0,0,w,h);const T=(now-dustStart)/1000;if(T>5)return;
+ for(const p of dust){const k=Math.min(1,T/2.2*p.sp);const e=eo(k);const a=p.a+T*1.6;const ox=w/2+Math.cos(a)*p.r*(1-e),oy=h*.45+Math.sin(a)*p.r*.35*(1-e);const px=ox+(p.tx-ox)*e,py=oy+(p.ty-oy)*e;
+  x.globalAlpha=Math.max(0,1-Math.max(0,T-2.4)/2)*(.5+.5*Math.sin(now*.01+p.a*9));x.fillStyle='#ffe7a6';x.beginPath();x.arc(px,py,p.s,0,7);x.fill()}x.globalAlpha=1}
+
+/* ---------- letter: magic wand writes the words ---------- */
+const mgC=$('mgC'),mgEls=[...document.querySelectorAll('#letter .mg')],mgSeq=[];
+mgEls.forEach((el,pi)=>{const txt=el.textContent;el.textContent='';const sr=document.createElement('span');sr.className='sr';sr.textContent=txt;el.appendChild(sr);
+ txt.split(/(\s+)/).forEach(part=>{if(!part)return;if(/^\s+$/.test(part)){el.appendChild(document.createTextNode(' '));return}
+  const w=document.createElement('span');w.className='w';w.setAttribute('aria-hidden','true');for(const c of part){const ch=document.createElement('span');ch.className='ch';ch.textContent=c;w.appendChild(ch);mgSeq.push({s:ch,p:pi,t:0})}el.appendChild(w)})});
+if(RM)mgSeq.forEach(o=>o.s.classList.add('on'));
+let mgStart=0,mgOn=false,mgIdx=0,mgEnd=0,mgFin=0,mgLast=null,mgDirty=false,stardust=[];
+const MG_CH=.02,MG_LINE=.15,MG_PAR=.38,MG_DELAY=1.3;
+function mgPos(el,cr){const r=el.getBoundingClientRect();return [r.right-cr.left,r.top-cr.top+r.height*.42]}
+function mgReset(){mgOn=false;mgFin=0;stardust=[];mgSeq.forEach(o=>{o.s.classList.remove('on')});$('letter').querySelector('.sig b').classList.remove('glint')}
+function startMagic(){mgReset();let t=0,py=null,pp=-1;for(const o of mgSeq){const y=o.s.getBoundingClientRect().top;if(pp>=0){if(o.p!==pp)t+=MG_PAR;else if(Math.abs(y-py)>4)t+=MG_LINE}o.t=t;t+=MG_CH;py=y;pp=o.p}mgEnd=t;mgIdx=0;mgStart=performance.now()+MG_DELAY*1000;mgOn=true}
+function mgBurst(pt){for(let i=0;i<46;i++){const a=i/46*6.283+rnd(-.1,.1),v=rnd(.8,3.2);stardust.push({x:pt[0],y:pt[1],vx:Math.cos(a)*v,vy:Math.sin(a)*v*.7,l:1,d:rnd(.012,.02),r:rnd(.7,1.9),c:i%3?'255,236,175':'190,215,255',st:i%4===0,ph:rnd(0,6.3)})}}
+function drawMagic(now){if(!mgOn&&!stardust.length&&!mgFin){if(mgDirty){const [x,w,h]=fit(mgC);x.clearRect(0,0,w,h);mgDirty=false}return}
+ const [x,w,h]=fit(mgC);x.clearRect(0,0,w,h);mgDirty=true;const T=(now-mgStart)/1000;const cr=mgC.getBoundingClientRect();let tip=null;
+ if(mgOn&&T>=0){while(mgIdx<mgSeq.length&&mgSeq[mgIdx].t<=T){mgSeq[mgIdx].s.classList.add('on');mgIdx++}
+  if(mgIdx<mgSeq.length){const nx=mgSeq[mgIdx],pv=mgSeq[Math.max(0,mgIdx-1)];const b=mgPos(nx.s,cr);
+   if(mgIdx===0){const k=Math.min(1,T/.2);tip=[b[0]-30*(1-k),b[1]-20*(1-k)]}
+   else{const a=mgPos(pv.s,cr);const f=Math.min(1,Math.max(0,(T-pv.t)/(nx.t-pv.t||1)));const jump=Math.abs(b[1]-a[1])>4;const e=jump?soft(f):f;tip=[a[0]+(b[0]-a[0])*e,a[1]+(b[1]-a[1])*e-(jump?Math.sin(Math.PI*f)*16:0)]}}
+  else{mgOn=false;mgFin=now;mgLast=mgPos(mgSeq[mgSeq.length-1].s,cr);mgBurst(mgLast);$('letter').querySelector('.sig b').classList.add('glint')}}
+ if(tip){for(let i=0;i<3;i++)stardust.push({x:tip[0]+rnd(-3,3),y:tip[1]+rnd(-3,3),vx:rnd(-.5,.5),vy:rnd(-.95,-.15),l:1,d:rnd(.011,.02),r:rnd(.6,1.7),c:Math.random()<.35?'190,215,255':'255,236,175',st:Math.random()<.16,ph:rnd(0,6.3)});
+  glow(x,tip[0],tip[1],34,'rgba(140,180,255,A)',.32);glow(x,tip[0],tip[1],16,'rgba(255,246,215,A)',.95);x.globalAlpha=1;star4(x,tip[0],tip[1],12+4*Math.sin(now*.018),1)}
+ if(mgFin){const k=(now-mgFin)/900;if(k>=1)mgFin=0;else{x.globalAlpha=1;glow(x,mgLast[0],mgLast[1],46*(1+k),'rgba(255,236,175,A)',.7*(1-k));star4(x,mgLast[0],mgLast[1],18+30*k,1-k)}}
+ for(let i=stardust.length-1;i>=0;i--){const p=stardust[i];p.x+=p.vx+Math.sin(now*.003+p.ph)*.25;p.y+=p.vy;p.vx*=.97;p.vy=p.vy*.97-.012;p.l-=p.d;if(p.l<=0){stardust.splice(i,1);continue}
+  const tw=.5+.5*Math.sin(now*.02+p.ph),a=p.l*(.45+.55*tw);if(p.st){x.globalAlpha=1;star4(x,p.x,p.y,3+p.r*2.4,a)}else{x.globalAlpha=a;x.fillStyle=`rgb(${p.c})`;x.beginPath();x.arc(p.x,p.y,p.r*(.6+.4*tw),0,7);x.fill()}}
+ x.globalAlpha=1}
+
+/* ---------- when: sparkler pen ---------- */
+const penSvg=$('penSvg'),paths=[...penSvg.querySelectorAll('path')],dot=penSvg.querySelector('.dot'),sparkC=$('sparkC');
+const lens=paths.map(p=>p.getTotalLength());paths.forEach((p,i)=>{p.style.strokeDasharray=lens[i];p.style.strokeDashoffset=RM?0:lens[i]});
+let penStart=0,penOn=false,sparks=[];const order=[0,1,'dot',2,3,4];const dur=[.5,.9,.25,.9,.6,.4];
+function startPen(){penStart=performance.now();penOn=true;sparks=[];paths.forEach((p,i)=>p.style.strokeDashoffset=lens[i]);dot.style.opacity=0}
+function drawPen(now){const [x,w,h]=fit(sparkC);x.clearRect(0,0,w,h);if(!penOn&&!sparks.length)return;let T=(now-penStart)/1000;let tip=null;
+ const vb=penSvg.viewBox.baseVal,sw=penSvg.clientWidth/vb.width,ox=w*(10/120),oy=h*(30/160);
+ let acc=0;for(let k=0;k<order.length;k++){const o=order[k],d=dur[k];const local=(T-acc)/d;
+  if(o==='dot'){if(local>0)dot.style.opacity=1}else{const p=paths[o];const f=Math.min(1,Math.max(0,local));p.style.strokeDashoffset=lens[o]*(1-f);if(local>0&&local<1){const pt=p.getPointAtLength(lens[o]*f);tip=[ox+(pt.x-vb.x)*sw,oy+(pt.y-vb.y)*sw]}}acc+=d+.08}
+ if(T>acc+.2)penOn=false;
+ if(tip&&!RM){for(let i=0;i<7;i++){const a=rnd(0,6.283),v=rnd(.6,3.4);sparks.push({x:tip[0],y:tip[1],vx:Math.cos(a)*v,vy:Math.sin(a)*v-.6,l:1})}glow(x,tip[0],tip[1],26,'rgba(255,236,180,A)',.9)}
+ for(let i=sparks.length-1;i>=0;i--){const s=sparks[i];s.x+=s.vx;s.y+=s.vy;s.vy+=.09;s.vx*=.97;s.l-=.035;if(s.l<=0){sparks.splice(i,1);continue}x.globalAlpha=s.l;x.strokeStyle='#ffe9b4';x.lineWidth=1.1;x.beginPath();x.moveTo(s.x,s.y);x.lineTo(s.x-s.vx*2.2,s.y-s.vy*2.2);x.stroke()}x.globalAlpha=1}
+function tick(){const d=Math.max(0,EVENT_TIME-Date.now());const v=[Math.floor(d/864e5),Math.floor(d/36e5)%24,Math.floor(d/6e4)%60,Math.floor(d/1e3)%60];['cdD','cdH','cdM','cdS'].forEach((id,i)=>{$(id).textContent=String(v[i]).padStart(2,'0')})}
+tick();setInterval(tick,1000);
+
+/* ---------- program ---------- */
+const prog=$('prog');prog.innerHTML=PROGRAM.map((r,i)=>`<li class="rv" style="--d:${(.4+i*.4).toFixed(2)}s"><time>${r[0]}</time><strong>${r[1]}</strong><svg class="gs" aria-hidden="true"><use href="#star4"/></svg></li>`).join('');
+function runFlare(){const f=$('flr'),items=[...prog.children];if(RM)return;f.style.opacity=1;items.forEach((li,i)=>setTimeout(()=>{const r=li.offsetTop+li.offsetHeight/2+prog.offsetTop;f.style.top=r+'px';f.style.left=(i%2?18:82)+'%';if(i===items.length-1)setTimeout(()=>f.style.opacity=0,1400)},(.4+i*.4)*1000))}
+
+/* ---------- where: dotted city ---------- */
+const cityC=$('cityC');let city=[],cityStart=0;
+function initCity(){const [,w,h]=fit(cityC);city=[];const base=h*.92;
+ for(let x=0;x<w;x+=3.2){const y1=base-h*.30-Math.sin(x/w*7+1)*h*.05-Math.sin(x/w*17)*h*.02;city.push({x,y:y1,a:.75,r:.85});const y2=base-h*.22-Math.sin(x/w*5+3)*h*.04;city.push({x,y:y2,a:.45,r:.75})}
+ let bx=0;while(bx<w){const bw=rnd(18,42),bh=rnd(h*.06,h*.2);if(Math.abs(bx+bw/2-w/2)>34){for(let yy=base-bh;yy<base;yy+=5)for(let xx=bx;xx<bx+bw;xx+=5)city.push({x:xx,y:yy,a:Math.random()<.5?.8:.32,r:.8})}bx+=bw+rnd(2,8)}
+ const tx=w/2,tt=h*.2;for(let yy=tt;yy<base;yy+=3.4){const k=(yy-tt)/(base-tt);const hw=4+k*26;for(let xx=-hw;xx<=hw;xx+=4.2)city.push({x:tx+xx,y:yy,a:(yy>base-h*.33&&yy<base-h*.29)?1:.45+.3*k,r:.8})}
+ for(let x=0;x<w;x+=2.4)city.push({x,y:base+rnd(0,3),a:.7,r:.7});
+ city.meta={tx,tt,w,h,base}}
+function drawCity(now){const [x,w,h]=fit(cityC);x.clearRect(0,0,w,h);const m=city.meta;if(!m)return;const T=(now-cityStart)/1000;
+ const reveal=m.base-(m.base-m.tt+20)*eo(Math.min(1,T/2.4));
+ for(const p of city){if(p.y<reveal)continue;x.globalAlpha=p.a*(.75+.25*Math.sin(now*.002+p.x));x.fillStyle='#bcd6ff';x.fillRect(p.x,p.y,p.r*1.4,p.r*1.4)}
+ x.globalAlpha=1;const wf=x.createLinearGradient(0,m.base,0,h);wf.addColorStop(0,'rgba(60,100,200,.25)');wf.addColorStop(1,'rgba(60,100,200,0)');x.fillStyle=wf;x.fillRect(0,m.base,w,h-m.base);
+ if(T>2){const k=Math.min(1,(T-2)/.6);x.save();x.globalAlpha=.6*k;x.strokeStyle='#ecca7a';x.lineWidth=.8;x.beginPath();x.ellipse(m.tx,m.tt,30,8,0,0,7);x.stroke();x.restore();star4(x,m.tx,m.tt,26*(1+.1*Math.sin(now*.004)),k)}
+ const mx=w*.8,my=h*.26;x.globalAlpha=Math.min(1,T/1.5);glow(x,mx,my,34,'rgba(230,240,255,A)',.25);x.fillStyle='#f5f6fb';x.beginPath();x.arc(mx,my,13,0,7);x.fill();x.globalCompositeOperation='destination-out';x.beginPath();x.arc(mx+6,my-4,12,0,7);x.fill();x.globalCompositeOperation='source-over';x.globalAlpha=1;
+ if(T<2.2){const p=eo(Math.min(1,T/1.6));const sx=w*.15+p*w*.35,sy=h*.12+p*h*.03;const g=x.createLinearGradient(sx-70,sy-6,sx,sy);g.addColorStop(0,'rgba(255,230,170,0)');g.addColorStop(1,'rgba(255,230,170,.9)');x.strokeStyle=g;x.lineWidth=1.5;x.beginPath();x.moveTo(sx-70,sy-6);x.lineTo(sx,sy);x.stroke();glow(x,sx,sy,10,'rgba(255,240,200,A)',(1-p))}}
+
+/* ---------- dress beads ---------- */
+{let s='';for(let i=0;i<=36;i++){const t=i/36,px=-10+t*380,py=(1-t)*(1-t)*20+2*(1-t)*t*70+t*t*20;s+=`<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${i%3?1.3:2.2}"/>`}$('beads').innerHTML=s}
+
+/* ---------- confetti / fireworks ---------- */
+const fxC=$('fxC'),finC=$('finC');let fx=[],fin=[],word=[],finStart=0;
+function burst(arr,cx,cy,n,conf){for(let i=0;i<n;i++){const a=rnd(0,6.283),v=conf?rnd(1,5):rnd(1.5,4.2);arr.push({x:cx,y:cy,vx:Math.cos(a)*v,vy:Math.sin(a)*v-(conf?3:0),l:1,conf,c:conf?['#ecca7a','#fff3c6','#dfe9f8','#c99a45','#9fb4d8'][i%5]:(Math.random()<.5?'#ffe7a6':'#dfe9ff'),rot:rnd(0,6),vr:rnd(-.3,.3),w:rnd(3,7)})}}
+function confetti(){const [,w,h]=fit(fxC);for(let i=0;i<120;i++)fx.push({x:rnd(0,w),y:rnd(-h*.3,0),vx:rnd(-.6,.6),vy:rnd(1,2.6),l:1,conf:true,c:['#ecca7a','#fff3c6','#dfe9f8','#c99a45','#9fb4d8'][i%5],rot:rnd(0,6),vr:rnd(-.2,.2),w:rnd(4,8),slow:true});burst(fx,w*.5,h*.16,90,false)}
+function drawParts(x,arr,g){for(let i=arr.length-1;i>=0;i--){const p=arr[i];p.x+=p.vx;p.y+=p.vy;p.vy+=p.conf?(p.slow?.012:.06):g;p.vx*=.985;p.l-=p.conf?(p.slow?.0035:.008):.014;p.rot+=p.vr;if(p.l<=0||p.y>x.canvas.height/DPR+20){arr.splice(i,1);continue}x.globalAlpha=Math.min(1,p.l*1.5);x.fillStyle=p.c;if(p.conf){x.save();x.translate(p.x,p.y);x.rotate(p.rot);x.fillRect(-p.w/2,-1.6,p.w,3.2);x.restore()}else{x.fillRect(p.x,p.y,1.8,1.8)}}x.globalAlpha=1}
+function drawFx(){const [x,w,h]=fit(fxC);x.clearRect(0,0,w,h);drawParts(x,fx,.03)}
+function initWord(){const [,w,h]=fit(finC);const o=document.createElement('canvas');const W=Math.round(w),Hh=Math.round(h*.3);o.width=W;o.height=Hh;const c=o.getContext('2d');c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.font=`${Math.min(W*.36,190)}px Prata, Georgia, serif`;c.fillText('2027',W/2,Hh/2);const d=c.getImageData(0,0,W,Hh).data;word=[];const st=Math.max(3,Math.round(W/150));for(let yy=0;yy<Hh;yy+=st)for(let xx=0;xx<W;xx+=st)if(d[(yy*W+xx)*4+3]>128)word.push({tx:xx,ty:yy+h*.05,x:rnd(0,w),y:rnd(0,h),ph:rnd(0,6.3)})}
+function drawFin(now){const [x,w,h]=fit(finC);x.clearRect(0,0,w,h);const T=(now-finStart)/1000;const e=ease(Math.min(1,T/2.6));
+ for(const p of word){const px=p.x+(p.tx-p.x)*e,py=p.y+(p.ty-p.y)*e;x.globalAlpha=.4+.6*Math.abs(Math.sin(p.ph+now*.003));x.fillStyle=Math.sin(p.ph*7)>.6?'#fff6dc':'#e8c26f';x.fillRect(px,py,1.7,1.7)}x.globalAlpha=1;
+ if(T>2&&Math.random()<.03)burst(fin,rnd(w*.15,w*.85),rnd(h*.05,h*.4),70,false);drawParts(x,fin,.025)}
+
+/* ---------- RSVP ---------- */
+const KEY='urilga-2027';let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){saved={}}
+function store(){try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}}
+const rF=$('rsvpF'),rT=$('rsvpT');
+function showThanks(d){$('sN').textContent=d.n;$('sP').textContent=d.p;$('sA').textContent=d.a;rF.hidden=true;rT.hidden=false}
+if(saved.rsvp)showThanks(saved.rsvp);
+function readR(){return{n:$('rName').value.trim(),p:$('rPhone').value.trim(),a:(rF.querySelector('input[name=ans]:checked')||{}).value}}
+function checkR(d){if(!d.n){$('rErr').textContent='Нэрээ бичнэ үү.';$('rName').focus();return false}if(!/^[0-9 +]{6,}$/.test(d.p)){$('rErr').textContent='Утасны дугаараа зөв бичнэ үү.';$('rPhone').focus();return false}if(!d.a){$('rErr').textContent='Хариугаа сонгоно уу.';return false}$('rErr').textContent='';return true}
+function gformURL(d){const e=encodeURIComponent;return GFORM.url+'?'+[[GFORM.name,d.n],[GFORM.phone,d.p],[GFORM.answer,d.a],['submit','Submit']].map(([k,v])=>k+'='+e(v)).join('&')}
+function afterSend(d){saved.rsvp=d;store();showThanks(d);if(!RM)confetti();setTimeout(()=>{const k=PLAN.findIndex(q=>q[0]==='finale');setTour(true,k)},2600)}
+const rSend=$('rSend');
+/* Google Form руу далдуур илгээнэ: шинэ хуудас нээгдэхгүй */
+function validR(d){return !!(d.n&&/^[0-9 +]{6,}$/.test(d.p)&&d.a)}
+const GOK=!!(GFORM&&/^https:\/\/docs\.google\.com\/forms\//.test(GFORM.url));
+let sending=false;
+async function sendForm(d){const body=new URLSearchParams([[GFORM.name,d.n],[GFORM.phone,d.p],[GFORM.answer,d.a]]);
+ try{await fetch(GFORM.url,{method:'POST',mode:'no-cors',body,keepalive:true});return true}catch(e){
+  try{if(navigator.sendBeacon&&navigator.sendBeacon(GFORM.url,body))return true}catch(e2){}return false}}
+async function doSend(){if(sending)return;const e=$('rErr');e.classList.remove('info');const d=readR();if(!checkR(d))return;
+ if(!GOK){afterSend(d);return}
+ sending=true;rSend.classList.add('busy');rSend.textContent='Илгээж байна…';setTour(false);
+ const ok=await sendForm(d);sending=false;rSend.classList.remove('busy');rSend.textContent='Илгээх';
+ if(ok)afterSend(d);else{e.textContent='Илгээж чадсангүй. Интернэт холболтоо шалгаад дахин дарна уу.'}}
+rSend.addEventListener('click',ev=>{ev.preventDefault();doSend()});
+rF.addEventListener('submit',ev=>{ev.preventDefault();doSend()});
+$('rEdit').addEventListener('click',()=>{const d=saved.rsvp||{};$('rName').value=d.n||'';$('rPhone').value=d.p||'';rF.querySelectorAll('input[name=ans]').forEach(r=>r.checked=r.value===d.a);rT.hidden=true;rF.hidden=false;$('rName').focus()});
+
+/* ---------- section entry hooks ---------- */
+function onEnter(id){if(RM)return;if(id==='letter'){startDust();startMagic()}if(id==='when')startPen();if(id==='program')runFlare();if(id==='where')cityStart=performance.now();if(id==='finale'){finStart=performance.now();initWord()}}
+
+/* ---------- auto tour ---------- */
+const PLAN=[['hero',0,3.9],['greet',0,1.2],['letter',1,15],['when',0,6.5],['program',1,10],['where',0,6],['dress',0,5],['rsvp',0,5],['finale',0,7]];
+let touring=false,tourTimer=null,scrollAnim=null;const tourB=$('tour');
+function scrollToY(y,ms,cb){cancelAnimationFrame(scrollAnim);const y0=scrollY,t0=performance.now();const step=n=>{const k=Math.min(1,(n-t0)/ms);scrollTo(0,Math.round(y0+(y-y0)*soft(k)));if(k<1)scrollAnim=requestAnimationFrame(step);else cb&&cb()};scrollAnim=requestAnimationFrame(step)}
+function runTour(i){if(!touring)return;if(i>=PLAN.length){setTour(false);replay();return}const [id,pan,hold]=PLAN[i];const s=$(id);const top=s.offsetTop;const over=s.offsetHeight-innerHeight;
+ const y=over<0?top+over/2:top;scrollToY(y,i===0?10:2200,()=>{if(!touring)return;if(id==='rsvp'&&!saved.rsvp){setTour(false);return}if(pan&&over>0)scrollToY(top+over,hold*1000*.6,()=>{tourTimer=setTimeout(()=>runTour(i+1),hold*400)});else tourTimer=setTimeout(()=>runTour(i+1),hold*1000)})}
+function setTour(on,from){touring=on;clearTimeout(tourTimer);cancelAnimationFrame(scrollAnim);tourB.setAttribute('aria-label',on?'Автоматаар гүйлгэхийг зогсоох':'Автоматаар гүйлгэх');$('tourI').innerHTML=on?'<rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/>':'<path d="M7 4l13 8-13 8z"/>';if(on){let k=0;if(from!=null)k=from;else{const y=scrollY+innerHeight*.3;PLAN.forEach(([id],j)=>{if($(id).offsetTop<=y)k=j})}runTour(k)}}
+let userPaused=false,idleT=0;
+function mainShown(){return $('main').style.display!=='none'}
+function tryResume(){clearTimeout(idleT);if(touring||userPaused||mapAway||!mainShown())return;const a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)){idleT=setTimeout(tryResume,4000);return}setTour(true)}
+function userMoved(ev){if(tourB.contains(ev.target)||sndB.contains(ev.target)||!mainShown())return;if(touring)setTour(false);clearTimeout(idleT);if(!userPaused)idleT=setTimeout(tryResume,7000)}
+let tY0=null;
+addEventListener('touchstart',ev=>{tY0=ev.touches[0]?ev.touches[0].clientY:null},{passive:true});
+addEventListener('touchmove',ev=>{if(tY0==null||!ev.touches[0])return;if(Math.abs(ev.touches[0].clientY-tY0)>12){tY0=null;userMoved(ev)}},{passive:true});
+addEventListener('wheel',userMoved,{passive:true});
+addEventListener('keydown',ev=>{if(/^(INPUT|TEXTAREA|SELECT)$/.test(ev.target.tagName))return;if(/^(ArrowUp|ArrowDown|PageUp|PageDown|Home|End| )$/.test(ev.key))userMoved(ev)});
+tourB.addEventListener('click',()=>{clearTimeout(idleT);userPaused=touring;setTour(!touring)});
+/* Байршил харах: газрын зургийг үзээд буцаж ирэхэд дараагийн нүүр рүү автоматаар шилжинэ */
+let mapAway=false,mapLeft=false,mapFb=0;
+function mapReturn(){if(!mapAway)return;mapAway=false;clearTimeout(mapFb);const k=PLAN.findIndex(q=>q[0]==='where')+1;setTimeout(()=>{if(!mapAway)setTour(true,k)},700)}
+$('mapBtn').addEventListener('click',()=>{mapAway=true;mapLeft=false;setTour(false);clearTimeout(mapFb);mapFb=setTimeout(()=>{if(mapAway&&!mapLeft&&document.visibilityState==='visible'&&document.hasFocus())mapReturn()},4000)});
+document.addEventListener('visibilitychange',()=>{if(!mapAway)return;if(document.visibilityState==='hidden')mapLeft=true;else if(mapLeft)mapReturn()});
+addEventListener('blur',()=>{if(mapAway)mapLeft=true});
+addEventListener('focus',()=>{if(mapAway&&mapLeft)mapReturn()});
+
+/* ---------- background music ---------- */
+const bgm=$('bgm'),sndB=$('snd');let musicOn=true;
+const SND_ON='<path d="M4 9h4l5-4v14l-5-4H4z" fill="#ecca7a" stroke="none"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>';
+const SND_OFF='<path d="M4 9h4l5-4v14l-5-4H4z" fill="#ecca7a" stroke="none"/><path d="M16 9l6 6M22 9l-6 6"/>';
+function playMusic(){if(!musicOn)return;try{bgm.volume=.6;const pr=bgm.play();if(pr&&pr.catch)pr.catch(()=>{})}catch(e){}}
+function setMusic(on){musicOn=on;$('sndI').innerHTML=on?SND_ON:SND_OFF;sndB.setAttribute('aria-label',on?'Хөгжмийг унтраах':'Хөгжим асаах');if(on)playMusic();else bgm.pause()}
+sndB.addEventListener('click',()=>setMusic(!musicOn));
+
+/* ---------- open & replay ---------- */
+const cover=$('cover');
+document.body.classList.add('locked');$('main').style.display='none';
+function open(ev){if(ev)ev.preventDefault();playMusic();sndB.classList.add('show');cover.classList.add('out');setTimeout(()=>{cover.style.display='none';$('main').style.display='';document.body.classList.remove('locked');scrollTo(0,0);initTree();initCity();playHero();vis.add('hero');tourB.classList.add('show');userPaused=false;setTour(true,0)},RM?0:900)}
+function runTourFrom1(){if(touring)runTour(1)}
+$('openBtn').addEventListener('click',open);
+function replay(){setTour(false);if(!RM)mgReset();document.querySelectorAll('main section.in').forEach(s=>s.classList.remove('in'));document.querySelectorAll('.rv.in').forEach(r=>r.classList.remove('in'));document.querySelectorAll('.rv').forEach(r=>{loose.unobserve(r);loose.observe(r)});document.querySelectorAll('main section').forEach(s=>{io.unobserve(s);io.observe(s)});$('main').style.display='none';tourB.classList.remove('show');cover.style.display='';scrollTo(0,0);document.body.classList.add('locked');requestAnimationFrame(()=>cover.classList.remove('out'));restartCover()}
+$('replay').addEventListener('click',replay);
+
+/* ---------- main loop ---------- */
+initSky();addEventListener('resize',()=>{initSky();if($('main').style.display!=='none'){initTree();initCity();if($('finale').classList.contains('in'))initWord()}});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if($('finale').classList.contains('in'))initWord()});
+const secs=[...document.querySelectorAll('main section')];
+function fadeSecs(){if(RM||$('main').style.display==='none')return;const vh=innerHeight;for(const s of secs){const r=s.getBoundingClientRect();if(r.bottom<-50||r.top>vh+50)continue;const ov=Math.max(0,Math.min(r.bottom,vh)-Math.max(r.top,0))/Math.min(r.height,vh);const k=Math.min(1,Math.max(0,(ov-.1)/.55));s.style.opacity=(.05+.95*k*k*(3-2*k)).toFixed(3)}}
+function loop(now){drawSky(now);fadeSecs();if(heroOn&&vis.has('hero'))drawTree(now);if(vis.has('letter')){drawDust(now);drawMagic(now)}if(vis.has('when'))drawPen(now);if(vis.has('where'))drawCity(now);if(vis.has('rsvp')||fx.length)drawFx();if(vis.has('finale'))drawFin(now);requestAnimationFrame(loop)}
+if(RM){paths.forEach(p=>p.style.strokeDashoffset=0);dot.style.opacity=1}
+requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
