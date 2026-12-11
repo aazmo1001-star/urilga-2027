@@ -602,7 +602,7 @@ $('rEdit').addEventListener('click',()=>{const d=saved.rsvp||{};$('rName').value
 function onEnter(id){if(RM)return;if(id==='letter'){startDust();startMagic()}if(id==='when')startPen();if(id==='program')runFlare();if(id==='where')cityStart=performance.now();if(id==='finale'){finStart=performance.now();initWord()}}
 
 /* ---------- auto tour ---------- */
-const PLAN=[['hero',0,3.9],['greet',0,1.2],['letter',1,15],['when',0,6.5],['program',1,10],['where',0,6],['dress',0,3.5],['rsvp',0,5],['finale',0,7]];
+const PLAN=[['hero',0,3.9],['greet',0,1.2],['letter',1,15],['when',0,6.5],['program',1,10],['where',0,6],['dress',0,1.6],['rsvp',0,5],['finale',0,7]];
 let touring=false,tourTimer=null,scrollAnim=null;const tourB=$('tour');
 function scrollToY(y,ms,cb){cancelAnimationFrame(scrollAnim);const y0=scrollY,t0=performance.now();const step=n=>{const k=Math.min(1,(n-t0)/ms);scrollTo(0,Math.round(y0+(y-y0)*soft(k)));if(k<1)scrollAnim=requestAnimationFrame(step);else cb&&cb()};scrollAnim=requestAnimationFrame(step)}
 function runTour(i){if(!touring)return;if(i>=PLAN.length){setTour(false);replay();return}const [id,pan,hold]=PLAN[i];const s=$(id);const top=s.offsetTop;const over=s.offsetHeight-innerHeight;
