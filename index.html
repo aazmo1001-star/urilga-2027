@@ -385,7 +385,7 @@ html,body{overflow-x:clip}
 #replay{margin-top:32px;font-size:11px}
 .credit{margin:24px 0 0;display:flex;flex-direction:column;align-items:center;gap:5px}
 .cr-l{font:500 10px/1 Montserrat,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:rgba(236,202,122,.8)}
-.cr-n{font:400 25px/1.3 Prata,Georgia,serif;letter-spacing:.03em;background:linear-gradient(110deg,#e9b85a 0%,#ffe9a8 28%,#fff6d8 42%,#fff 50%,#fff6d8 58%,#ffe9a8 72%,#e9b85a 100%);background-size:250% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 6px rgba(255,226,150,.8)) drop-shadow(0 0 16px rgba(236,202,122,.5));animation:crShine 3.2s ease-in-out infinite}
+.cr-n{font:400 20px/1.3 Prata,Georgia,serif;letter-spacing:.03em;background:linear-gradient(110deg,#e9b85a 0%,#ffe9a8 28%,#fff6d8 42%,#fff 50%,#fff6d8 58%,#ffe9a8 72%,#e9b85a 100%);background-size:250% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 6px rgba(255,226,150,.8)) drop-shadow(0 0 16px rgba(236,202,122,.5));animation:crShine 3.2s ease-in-out infinite}
 @keyframes crShine{0%{background-position:100% 0}60%,100%{background-position:0% 0}}
 .cr-s{font:10px/1.4 Montserrat,Arial,sans-serif;letter-spacing:.06em;color:rgba(230,224,204,.5)}
 </style>
@@ -602,7 +602,7 @@ $('rEdit').addEventListener('click',()=>{const d=saved.rsvp||{};$('rName').value
 function onEnter(id){if(RM)return;if(id==='letter'){startDust();startMagic()}if(id==='when')startPen();if(id==='program')runFlare();if(id==='where')cityStart=performance.now();if(id==='finale'){finStart=performance.now();initWord()}}
 
 /* ---------- auto tour ---------- */
-const PLAN=[['hero',0,3.9],['greet',0,1.2],['letter',1,15],['when',0,6.5],['program',1,10],['where',0,6],['dress',0,5],['rsvp',0,5],['finale',0,7]];
+const PLAN=[['hero',0,3.9],['greet',0,1.2],['letter',1,15],['when',0,6.5],['program',1,10],['where',0,6],['dress',0,3.5],['rsvp',0,5],['finale',0,7]];
 let touring=false,tourTimer=null,scrollAnim=null;const tourB=$('tour');
 function scrollToY(y,ms,cb){cancelAnimationFrame(scrollAnim);const y0=scrollY,t0=performance.now();const step=n=>{const k=Math.min(1,(n-t0)/ms);scrollTo(0,Math.round(y0+(y-y0)*soft(k)));if(k<1)scrollAnim=requestAnimationFrame(step);else cb&&cb()};scrollAnim=requestAnimationFrame(step)}
 function runTour(i){if(!touring)return;if(i>=PLAN.length){setTour(false);replay();return}const [id,pan,hold]=PLAN[i];const s=$(id);const top=s.offsetTop;const over=s.offsetHeight-innerHeight;
